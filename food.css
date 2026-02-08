@@ -1,0 +1,710 @@
+:root {
+  --gr: rgba(35, 48, 0, 1);
+  --bl: rgba(0, 0, 0, 1);
+  --w: rgba(255, 255, 255, 1);
+  --g: rgba(77, 77, 77, 1);
+  --bc: rgba(235, 240, 228, 1);
+  --green: rgba(94, 102, 0, 1);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  font-family: sans-serif;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 46px 10rem;
+  background-color: var(--gr);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 45px;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.links a {
+  text-decoration: none;
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 26px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  vertical-align: middle;
+  color: var(--w);
+}
+
+.links button {
+  width: 285px;
+  height: 88px;
+  border-width: 2px;
+  padding: 20px 40px;
+  border: 2px solid rgba(255, 255, 255, 1);
+  background-color: var(--gr);
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 48px;
+  letter-spacing: 0px;
+  color: var(--w);
+}
+
+header {
+  padding: 100px 10rem;
+  background-color: var(--gr);
+}
+
+.head-1 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.ht-1 h1 {
+  position: relative;
+  z-index: 20;
+  width: 607px;
+  height: 356px;
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 88px;
+  line-height: 102px;
+  color: var(--w);
+}
+
+.ht-1 p {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 140%;
+  letter-spacing: 2%;
+  color: var(--w);
+}
+
+.ht-1 svg {
+  margin-top: 50px;
+}
+
+.food {
+  position: relative;
+  top: 100px;
+  width: 792px;
+  height: 931px;
+  margin-left: -150px;
+}
+
+.foods {
+  position: relative;
+  z-index: 10;
+  bottom: 100px;
+  right: 400px;
+  width: 654px;
+  height: 240px;
+}
+
+.head-2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 100px;
+}
+
+.img-1 h1 {
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 68px;
+  line-height: 84px;
+  letter-spacing: 0px;
+  color: var(--w);
+  margin-top: 20px;
+}
+
+.img-1 p {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 140%;
+  letter-spacing: 2%;
+  color: var(--w);
+}
+
+.img-01 {
+  width: 692px;
+  height: 460px;
+}
+
+.sec-1 {
+  padding: 100px 10rem;
+}
+
+.start {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stext h1 {
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 108px;
+  line-height: 120px;
+  letter-spacing: 0px;
+  color: var(--bl);
+  width: 523px;
+}
+
+.stext p {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 140%;
+  letter-spacing: 2%;
+  color: var(--bl);
+}
+
+.start img {
+  position: relative;
+  right: 88px;
+  bottom: 100px;
+}
+
+.cards {
+  display: grid;
+  gap: 50px;
+  margin-top: -250px;
+  grid-template-columns: repeat(2, 1fr);
+  padding: 0px 10rem;
+}
+
+.card {
+  width: 492px;
+  height: 226px;
+}
+
+.card h2 {
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 64px;
+  letter-spacing: 0px;
+  text-align: end;
+  color: var(--bl);
+}
+
+.card svg {
+  width: 492px;
+}
+
+.card h1 {
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 64px;
+  letter-spacing: 0px;
+  color: var(--bl);
+}
+
+.card p {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 140%;
+  letter-spacing: 2%;
+  color: var(--g);
+  margin-top: 12px;
+}
+
+.sec-2 {
+  height: 930px;
+  background-color: var(--bc);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 10rem;
+}
+
+.Leaf {
+  width: 265px;
+  height: 272px;
+  position: relative;
+  top: 200px;
+}
+
+.cooker {
+  width: 752px;
+  height: 633px;
+  position: relative;
+  top: 37px;
+  right: 100px;
+}
+
+.sct-2 h1 {
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 88px;
+  line-height: 80px;
+  letter-spacing: 0px;
+  color: var(--bl);
+}
+
+.sct-2 p {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 140%;
+  letter-spacing: 2%;
+  color: var(--g);
+  margin-top: 16px;
+}
+
+.Leaf-2 {
+  position: relative;
+  top: 100px;
+}
+
+.sec-3 {
+  padding: 0px 10rem;
+}
+
+.cards-2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.card-2 {
+  width: 508px;
+  height: 470px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.card-2 svg {
+  width: 160px;
+  height: 160px;
+}
+
+.card-2 h1 {
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 38px;
+  line-height: 44px;
+  letter-spacing: 0px;
+  text-align: center;
+  color: var(--bl);
+}
+
+.card-2 p {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 140%;
+  letter-spacing: 2%;
+  text-align: center;
+  color: var(--g);
+  margin-top: 12px;
+}
+
+.sec-4 {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  padding: 100px 10rem;
+}
+
+.card-01 img {
+  width: 592px;
+  height: 592px;
+}
+
+.card-01 button {
+  width: 173px;
+  height: 52px;
+  box-shadow: 1px 1px 12px 0px rgba(0, 0, 0, 0.08);
+  background-color: var(--green);
+  color: var(--w);
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 26px;
+  line-height: 48px;
+  letter-spacing: 0px;
+  border: none;
+  position: relative;
+  bottom: 580px;
+  left: 400px;
+}
+
+.avatar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.avatar h2 {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 2%;
+  color: var(--green);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.span {
+  width: 4px;
+  height: 4px;
+  border-radius: 50px;
+  background-color: var(--green);
+}
+
+.card-01 h1 {
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 38px;
+  line-height: 64px;
+  letter-spacing: 0px;
+  color: var(--bl);
+}
+
+.span-2 svg {
+  width: 592px;
+}
+
+.card-01 p {
+  font-family: Lato;
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 140%;
+  letter-spacing: 2%;
+  color: var(--gr);
+  margin-top: 18px;
+}
+
+.let {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.let h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 140%;
+  letter-spacing: 2%;
+  color: var(--bl);
+}
+
+.let svg {
+  margin-top: 7px;
+}
+
+.sec-5 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 913px;
+  background-color: var(--bc);
+}
+
+.sec-5 h1 {
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 108px;
+  line-height: 120px;
+  letter-spacing: 0px;
+  text-align: center;
+  color: var(--bl);
+}
+
+.sec-5 h2 {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 140%;
+  letter-spacing: 2%;
+  text-align: center;
+  color: var(--bl);
+}
+
+.data {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 100px;
+  gap: 40px;
+}
+
+.data input {
+  width: 356px;
+  height: 76px;
+  border-width: 2px;
+  padding: 30px 40px;
+  border: 2px solid rgba(0, 0, 0, 1);
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 140%;
+  letter-spacing: 2%;
+  color: var(--bl);
+}
+
+.sec-5 button {
+  width: 244px;
+  height: 78px;
+  border-width: 2px;
+  border: 2px solid rgba(0, 0, 0, 1);
+  background-color: var(--gr);
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 48px;
+  letter-spacing: 0px;
+  color: var(--w);
+  margin-top: 100px;
+}
+
+.three {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  margin-top: 50px;
+  justify-content: center;
+}
+
+.card-02 {
+  width: 408px;
+  height: 510px;
+  background-image: url("./images/foodd.svg");
+}
+
+.card-03 {
+  width: 408px;
+  height: 510px;
+  background-image: url("./images/fooddd.svg");
+}
+
+.card-04 {
+  width: 408px;
+  height: 510px;
+  background-image: url("./images/foodddd.svg");
+}
+
+.Starters {
+  display: flex;
+  align-items: center;
+  padding: 48px 40px;
+  justify-content: space-between;
+}
+
+.Starters h1 {
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 64px;
+  letter-spacing: 0px;
+  color: var(--bl);
+}
+
+.sec-6 {
+  padding: 100px 10rem;
+}
+
+.energy {
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 88px;
+  line-height: 120px;
+  letter-spacing: 0px;
+  text-align: center;
+  color: var(--bl);
+}
+
+.sec-6 p {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 140%;
+  letter-spacing: 2%;
+  text-align: center;
+  color: var(--g);
+}
+
+.sec-7 {
+  padding: 100px 10rem;
+}
+
+.sec-7 p {
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 64px;
+  letter-spacing: 0px;
+  color: var(--bl);
+}
+
+.vergul {
+  position: relative;
+  left: 900px;
+  bottom: 200px;
+  z-index: -1;
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ava {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.a-text h1 {
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 48px;
+  letter-spacing: 0px;
+  color: var(--bl);
+}
+
+.a-text h2 {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 2%;
+  color: var(--g);
+}
+
+footer {
+  background-color: var(--gr);
+}
+
+.footer {
+  padding: 100px 10rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer h1 {
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 68px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  color: var(--w);
+}
+
+.Contact h1 {
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 48px;
+  letter-spacing: 0px;
+}
+
+.Contact h2 {
+  margin-top: 30px;
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 25px;
+  letter-spacing: 2%;
+  color: var(--w);
+}
+
+.btns {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-top: 40px;
+}
+
+.btns input {
+  width: 423px;
+  height: 86px;
+  background-color: var(--gr);
+  border-width: 2px;
+  padding: 30px 40px;
+  border: 2px solid rgba(255, 255, 255, 1);
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 140%;
+  letter-spacing: 2%;
+  color: var(--w);
+}
+
+.btns button {
+  width: 200px;
+  height: 86px;
+  background-color: var(--green);
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 48px;
+  letter-spacing: 0px;
+  color: var(--w);
+  border: none;
+}
+
+.Contact p {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 2%;
+  vertical-align: middle;
+  color: var(--w);
+  margin-top: 12px;
+}
+
+.tag {
+  margin-top: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 10rem;
+}
+
+.tag h2 {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 140%;
+  letter-spacing: 2%;
+  color: var(--w);
+}

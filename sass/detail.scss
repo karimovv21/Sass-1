@@ -1,0 +1,31 @@
+@import "d-nav";
+@import "d-header";
+@import "d-footer";
+@import "d-button";
+
+$b: rgba(0, 0, 0, 1);
+$r: rgba(219, 68, 68, 1);
+$w: rgba(250, 250, 250, 1);
+
+@mixin item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin item-2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    font-family: sans-serif;
+}

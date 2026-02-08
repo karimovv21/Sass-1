@@ -1,0 +1,178 @@
+:root {
+  --bl: rgba(14, 14, 14, 1);
+  --g: rgba(111, 112, 121, 1);
+  --bc: rgba(0, 0, 0, 0.85);
+  --gr: rgba(0, 153, 51, 1);
+  --w: rgba(255, 255, 255, 1);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  font-family: sans-serif;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.head-1 {
+  display: grid;
+  place-items: center;
+  margin-left: 260px;
+}
+
+.head-1 h1 {
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 33px;
+  line-height: 120%;
+  letter-spacing: 0px;
+  text-align: center;
+  margin-top: 40px;
+  color: var(--bl);
+}
+
+.head-1 p {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 15px;
+  line-height: 145%;
+  letter-spacing: 0px;
+  text-align: center;
+  color: var(--bl);
+  margin-top: 20px;
+}
+
+form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-top: 16px;
+}
+
+.inp {
+  margin-top: 24px;
+}
+
+.inp h2 {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: var(--g);
+}
+
+.inp input {
+  width: 441px;
+  height: 44px;
+  padding: 4px 12px;
+  border-radius: 10px;
+  border-width: 1px;
+  margin-top: 4px;
+  border: 1px solid var(--Line-Generic-Active, rgba(0, 0, 0, 0.3));
+
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0px;
+  vertical-align: middle;
+  color: var(--bc);
+}
+
+.checkbox {
+  margin-top: 24px;
+}
+
+.check{
+    display: flex;
+    align-items: start;
+    margin-left: -100px;
+    gap: 7px;
+}
+
+.check h3 {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0px;
+  color: var(--bl);
+}
+
+.check span{
+    text-decoration: underline;
+    color: var(--bl);
+}
+
+.checkbox a {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0px;
+  text-decoration: none;
+  color: var(--gr);
+}
+
+.head-1 button {
+  width: 127px;
+  height: 44px;
+  padding: 12px 24px;
+  border-radius: 10px;
+  border: none;
+  margin-top: 40px;
+  background-color: var(--gr);
+
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0px;
+  vertical-align: middle;
+  color: var(--w);
+}
+
+.href {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0px;
+  vertical-align: middle;
+  color: var(--gr);
+  margin-top: 40px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.href svg {
+  margin-top: 5px;
+}
+
+.nami {
+  color: var(--gr);
+}
+
+.left {
+  height: 833px;
+}

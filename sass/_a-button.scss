@@ -1,0 +1,45 @@
+$b: rgba(0, 0, 0, 1);
+$r: rgba(219, 68, 68, 1);
+$w: rgba(250, 250, 250, 1);
+
+@mixin item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin item-2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btns {
+  @include item-2();
+  gap: 10px;
+}
+
+.btns input {
+  width: 243px;
+  height: 38px;
+  border-radius: 4px;
+  padding: 20px 7px;
+  border: 2px solid $b;
+
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 0%;
+}
+
+.exclusive input {
+  width: 217px;
+  height: 48px;
+  border-radius: 4px;
+  padding: 16px 12px;
+  border-width: 1.5px;
+  border: 2px solid $w;
+  background-color: $b;
+}
