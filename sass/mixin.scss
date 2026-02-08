@@ -1,0 +1,82 @@
+// @mixin item{
+//     display: flex;
+//     align-items: center;
+//     justify-content: space-between;
+// }
+
+// @mixin font{
+//     text-align: center;
+//     text-decoration: none;
+//     font-family: sans-serif;
+//     font-size: 400;
+// }
+
+// nav{
+//     @include item;
+// }
+
+//  h1{
+//     @include font;
+// }
+
+@mixin flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+@mixin fonts($color, $size, $weight, $align, $line, $spacing){
+    color: $color;
+    font-size: $size;
+    font-weight: $weight;
+    text-align: $align;
+    line-height: $line;
+    letter-spacing: $spacing;
+}
+
+@mixin flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin fonts($color, $size, $weight, $align, $line, $spacing) {
+  @if $color != red {
+    @error "Rang faqat qizil yozishing kerak ko'zingni och 🙂";
+  }
+
+  color: $color;
+  font-size: $size;
+  font-weight: $weight;
+  text-align: $align;
+  line-height: $line;
+  letter-spacing: $spacing;
+
+  @if $spacing > 5 {
+    @error "spacing must not be more than 5px";
+  }
+}
+
+h1{
+    @include fonts(red, 50px, bold, center, 100%, 0%)
+}
+
+.box {
+  @include flex;
+}
+
+h1 {
+  @include fonts(red, 50px, bold, center, 100%, 3px);
+}
+
+h2 {
+  @include fonts(red, 20px, 400, left, 100%, 4px);
+}
+
+p {
+  @include fonts(red, 20px, 500, right, 100%, 5px);
+}
+
+span {
+  @include fonts(green, 20px, 100, center, 100%, 0);
+}

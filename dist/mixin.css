@@ -1,0 +1,17 @@
+/* Error: "Rang faqat qizil yozishing kerak ko'zingni och 🙂"
+ *    ,
+ * 81 |   @include fonts(green, 20px, 100, center, 100%, 0);
+ *    |   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ *    '
+ *   sass\mixin.scss 81:3  root stylesheet */
+
+body::before {
+  font-family: "Source Code Pro", "SF Mono", Monaco, Inconsolata, "Fira Mono",
+      "Droid Sans Mono", monospace, monospace;
+  white-space: pre;
+  display: block;
+  padding: 1em;
+  margin-bottom: 1em;
+  border-bottom: 2px solid black;
+  content: "Error: \"Rang faqat qizil yozishing kerak ko'zingni och \1f642 \"\a    \2577 \a 81 \2502    @include fonts(green, 20px, 100, center, 100%, 0);\d\a    \2502    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\a    \2575 \a   sass\\mixin.scss 81:3  root stylesheet";
+}

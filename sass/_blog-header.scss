@@ -1,0 +1,51 @@
+$bg: rgba(247, 237, 232, 1);
+$r: rgba(205, 70, 49, 1);
+$b: black;
+$g: rgba(77, 77, 77, 1);
+
+@mixin item{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header {
+  height: 635px;
+  background-color: $bg;
+}
+
+.bacground {
+  @include item;
+}
+
+.ht {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-top: -400px;
+}
+
+.ht h1 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 96px;
+  line-height: 100%;
+  letter-spacing: -4%;
+  text-align: center;
+  color: $b;
+}
+
+.ht span {
+  color: $r;
+}
+
+.ht p {
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 160%;
+  text-align: center;
+  color: $g;
+  margin-top: 10px;
+}

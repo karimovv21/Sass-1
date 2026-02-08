@@ -1,0 +1,38 @@
+$b: black;
+$r: rgba(205, 70, 49, 1);
+$bg: rgba(247, 237, 232, 1);
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 4rem;
+  background-color: $bg;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 123px;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.links a {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: $b;
+  text-decoration: none;
+
+  &:hover {
+    color: $r;
+  }
+}

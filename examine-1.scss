@@ -1,0 +1,1339 @@
+$w: white;
+$dark-blue:rgba(7, 7, 7, 1);
+$r:rgba(252, 56, 103, 1);
+$dark-gray:rgba(100, 100, 100, 1);
+$gray:rgba(196, 196, 196, 1);
+:root{
+    --w:white
+    --dark-blue:rgba(7, 7, 7, 1);
+    --r:rgba(252, 56, 103, 1);
+    --dark-gray:rgba(100, 100, 100, 1);
+    --gray:rgba(196, 196, 196, 1);
+}
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  font-family: sans-serif;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 4rem;
+  height: 100px;
+  background-color: $dark-blue;
+}
+
+.logo a {
+  font-family: Raleway;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-decoration: none;
+  color: rgba(196, 196, 196, 1);
+  &:hover{
+    color: #fff;
+  }
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.links a {
+  font-family: Ubuntu;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-decoration: none;
+  color: rgba(100, 100, 100, 1);
+
+  &:hover{
+    color: #fff;
+  }
+}
+
+.links button {
+  display: inline-block;
+  padding: 12px 36px;
+  border: 2px solid #fff;
+  border-radius: 50px;   
+  background: transparent;
+  color: #fff; 
+  font-size: 18px;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  
+  &:hover {
+    background: #fff;
+    color: #000;
+    transform: scale(1.05);
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+.hamburger{
+    display: none;
+}
+
+header{
+    background-color: $dark-blue;
+}
+
+.ht{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+    padding: 24px 6rem;
+    margin-top: -0px;
+}
+
+.tt h1{
+  font-family: Ubuntu;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 56px;
+  line-height: 74.4px;
+  letter-spacing: 0%;
+  text-transform: capitalize;
+  color: $w;
+}
+
+.tt p{
+  font-family: Ubuntu;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 32px;
+  letter-spacing: 0px;
+  color: $gray;
+}
+
+.tt button{
+  width: 169px;
+  height: 61px;
+  margin-top: 20px;
+  top: 531px;
+  left: 141px;
+  justify-content: space-between;
+  border-radius: 87px;
+  padding: 16px 2rem;
+  background-color: $r;
+  color: $w;
+  border: none;
+  font-family: DM Sans;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 180%;
+  letter-spacing: 0%;
+
+  &:hover {
+    background: #fff;
+    color: #000;
+    transform: scale(1.05);
+  }
+
+  &:active {
+    transform: scale(0.97);
+   }
+}
+
+.top{
+    background-color: $w;
+}
+
+.followers{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 10rem;
+}
+
+.f p{
+    font-family: Ubuntu;
+font-weight: 700;
+font-size: 64px;
+line-height: 100%;
+letter-spacing: -0.5%;
+text-align: center;
+color: $dark-blue;
+}
+
+.f h2{
+    font-family: DM Sans;
+font-weight: 700;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: -0.5%;
+color: $dark-blue;
+margin-top: 10px;
+}
+
+.f h3{
+    font-family: DM Sans;
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: -0.5%;
+color: $gray;
+text-align: center;
+margin-top: 10px;
+}
+
+.ht-2{
+    padding: 24px 4rem;
+    background-color: $dark-blue;
+}
+
+.ht-2 h1{
+    font-family: Ubuntu;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 1px;
+text-transform: uppercase;
+color: $w;
+}
+
+.two{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.h1 h1{
+    font-family: Ubuntu;
+font-weight: 700;
+font-style: Bold;
+font-size: 30px;
+line-height: 40px;
+letter-spacing: -0.5px;
+text-transform: capitalize;
+color: $w;
+}
+
+.h2 h2{
+    font-family: Ubuntu;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 150%;
+letter-spacing: 0px;
+color: $w;
+}
+
+.three{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.tx{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sp{
+    margin-top: -60px;
+}
+
+.p h1{
+    font-family: Ubuntu;
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0px;
+text-transform: capitalize;
+}
+
+.p p{
+    font-family: Ubuntu;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 150%;
+letter-spacing: 0px;
+color: $w;
+margin-top: 10px;
+}
+
+.sct-1{
+    margin-top: 50px;
+    padding: 24px 4rem;
+    background-color: $dark-blue;
+}
+
+.sc-t h1{
+    text-align: center;
+    font-family: Ubuntu;
+font-weight: 700;
+font-style: Bold;
+font-size: 36px;
+line-height: 100%;
+letter-spacing: 0%;
+color: $w;
+}
+
+.sc-t h2{
+    text-align: center;
+    font-family: Ubuntu;
+font-weight: 500;
+font-style: Medium;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+color: $w;
+margin-top: 10px;
+}
+
+.cards{
+    display: grid;
+    gap: 30px;
+    margin-left: 50px;
+    margin-top: 50px;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.card{
+width: 580px;
+height: 267px;
+border-radius: 12px;
+background-color: $w;
+display: flex;
+align-items: center;
+padding: 24px 32px;
+}
+
+.card-0{
+width: 580px;
+height: 267px;
+border-radius: 12px;
+background-color: $w;
+display: flex;
+align-items: center;
+padding: 24px 32px;
+}
+
+.cards button{
+    display: none;
+  width: 369px;
+  height: 120px;
+  margin-top: 20px;
+  top: 531px;
+  left: 141px;
+  justify-content: space-between;
+  border-radius: 87px;
+  padding: 16px 2rem;
+  background-color: $r;
+  color: $w;
+  border: none;
+  font-family: DM Sans;
+  font-weight: 500;
+  font-size: 50px;
+  line-height: 180%;
+  letter-spacing: 0%;
+  &:active {
+    transform: scale(0.97);
+   }
+}
+
+.card-text h1{
+    font-family: Ubuntu;
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+color: $dark-blue;
+margin-left: 30px;
+}
+
+.card-text p{
+    font-family: Ubuntu;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 160%;
+letter-spacing: 0%;
+color: $dark-blue;
+margin-top: 10px;
+margin-left: 30px;
+}
+
+.box{
+width: 80px;
+height: 80px;
+border-radius: 50px;
+background-color: $r;
+display: flex;
+align-items: center;
+justify-content: center;
+margin-top: -100px;
+}
+
+.sct-2{
+    margin-top: 50px;
+}
+
+.sc-t2 h1{
+    font-family: Ubuntu;
+font-weight: 400;
+font-style: Regular;
+font-size: 40px;
+line-height: 100%;
+letter-spacing: 0%;
+color: $w;
+text-align: center;
+}
+
+.sc-t2 p{
+    font-family: Ubuntu;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 24px;
+letter-spacing: 0%;
+text-align: center;
+color: $gray;
+margin-top: 10px;
+}
+
+.images{
+    display: grid;
+    gap: 30px;
+    padding: 24px 6rem;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+section{
+    background-color: $dark-blue;
+}
+
+.text-1{
+    padding: 24px 4rem;
+    margin-top: 0px;
+    text-align: center;
+}
+
+.text-1 h1{
+    font-family: Ubuntu;
+font-weight: 500;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: $w;
+}
+
+.text-1 p{
+    font-family: Ubuntu;
+font-weight: 500;
+font-size: 40px;
+line-height: 50px;
+letter-spacing: 0%;
+text-align: center;
+color: $w;
+margin-top: 10px;
+}
+
+.cards-2{
+    padding: 24px 4rem;
+    margin-top: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card-2{
+    width: 300px;
+height: 450px;
+padding: 56px 24px;
+border-radius: 12px;
+background-color: $w;
+}
+.card-02{
+    width: 300px;
+height: 450px;
+padding: 56px 24px;
+border-radius: 12px;
+background-color: $w;
+}
+
+.cards-2 button{
+    display: none;
+  width: 369px;
+  height: 120px;
+  margin-top: 20px;
+  top: 531px;
+  left: 141px;
+  justify-content: space-between;
+  border-radius: 87px;
+  padding: 16px 2rem;
+  background-color: $r;
+  color: $w;
+  border: none;
+  font-family: DM Sans;
+  font-weight: 500;
+  font-size: 50px;
+  line-height: 180%;
+  letter-spacing: 0%;
+
+  &:hover {
+    background: #fff;
+    color: #000;
+    transform: scale(1.05);
+  }
+  
+  &:active {
+    transform: scale(0.97);
+   }
+}
+
+.card-2 h6{
+    font-family: Ubuntu;
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+color: $dark-blue;
+}
+
+.card-2 h1{
+    font-family: Ubuntu;
+font-weight: 500;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: 0%;
+color: $dark-blue;
+margin-top: 20px;
+}
+
+.card-2 span{
+    font-family: Ubuntu;
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: $dark-blue;
+}
+
+.card-02 h6{
+    font-family: Ubuntu;
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+color: $dark-blue;
+}
+
+.card-02 h1{
+    font-family: Ubuntu;
+font-weight: 500;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: 0%;
+color: $dark-blue;
+margin-top: 20px;
+}
+
+.card-02 span{
+    font-family: Ubuntu;
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: $dark-blue;
+}
+
+.txts h1{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: Ubuntu;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+color: $dark-blue;
+}
+
+.card-2 button{
+    display: block;
+    cursor: pointer;
+  transition: all 0.3s ease;
+  width: 165px;
+  margin-left: 35px;
+  margin-top: 50px;
+height: 54px;
+border-radius: 50px;
+border-width: 1.2px;
+font-size: 16px;
+background-color: #000;
+  &:hover {
+    color: $w;
+    background-color: #000;
+    transform: scale(1.05);
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+.card-02 button{
+    display: block;
+    cursor: pointer;
+  transition: all 0.3s ease;
+  width: 165px;
+  margin-left: 35px;
+  margin-top: 50px;
+height: 54px;
+border-radius: 50px;
+border-width: 1.2px;
+font-size: 16px;
+background-color: #000;
+  &:hover {
+    color: $w;
+    background-color: #000;
+    transform: scale(1.05);
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+.text-2{
+    text-align: center;
+    background-color: $w;
+}
+
+.text-2 h6{
+    font-family: Cerebri Sans;
+font-weight: 600;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: $gray;
+margin-top: 30px;
+}
+
+.text-2 h1{
+    font-family: Ubuntu;
+font-weight: 700;
+font-style: Bold;
+font-size: 40px;
+line-height: 64px;
+letter-spacing: 0%;
+color: $dark-blue;
+}
+
+.text-2 button{
+    cursor: pointer;
+  transition: all 0.3s ease;
+  width: 165px;
+  margin-left: 35px;
+  margin-top: 20px;
+height: 54px;
+color: $w;
+border-radius: 50px;
+border-width: 1.2px;
+background-color: $r;
+  &:hover {
+    color: $dark-blue;
+    background-color: $w;
+    transform: scale(1.05);
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: $dark-blue;
+    padding: 24px 4rem;
+    margin-top: 50px;
+}
+
+.ft-1 h1{
+    font-family: Cerebri Sans;
+font-weight: 800;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+color: $w;
+}
+
+.ft-1 p{
+    font-family: Ubuntu;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 24px;
+letter-spacing: 0%;
+color: $gray;
+margin-top: 10px;
+}
+
+.web{
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.web a{
+    text-decoration: none;
+}
+
+.ft-2{
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    justify-content: space-between;
+}
+
+.f h1{
+    font-family: Ubuntu;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: $w;
+}
+
+.f h2{
+    margin-top: 30px;
+    font-family: Ubuntu;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+color: $gray;
+}
+
+@media (max-width:1444px) {
+    nav{
+        width: 1444px;
+    }
+
+    header{
+        width: 1444px;
+    }
+
+    section{
+        width: 1444px;
+    }
+
+    footer{
+        width: 1444px;
+    }
+}
+
+@media (max-width: 768px) {
+    nav{
+        .links{
+            display: none;
+        }
+        
+        .hamburger{
+            display: block;
+        }
+
+        .hamburger img {
+          width: 80px;
+          height: 80px;
+        }
+
+        .logo a{
+            font-size: 50px;
+        }
+
+
+    }
+}
+
+@media (max-width: 480px) {
+    .logo a{
+        font-size: 80px;
+    }
+    
+    nav{
+        height: 200px;
+    }
+
+    .hamburger img{
+        width: 200px;
+        height: 200px;
+    }
+
+    .ht{
+        display: flex;
+        flex-direction: column-reverse;
+        flex-wrap: wrap;
+    }
+
+    .img img{
+        width: 1200px;
+        height: 1200px;
+    }
+
+    .tt h1{
+        margin-top: 50px;
+        font-size: 100px;
+    }
+
+    .tt p{
+        margin-top: 30px;
+        font-size: 40px;
+    }
+
+    .tt button{
+        width: 326px;
+        height: 83px;
+        font-size: 30px;
+    }
+
+    .f p{
+        font-size: 80px;
+    }
+
+    .f h2{
+        font-size: 40px;
+    }
+
+    .f h3{
+        font-size: 30px;
+    }
+
+    .ht-2 h1{
+        text-align: center;
+        font-size: 80px;
+    }
+
+    .two{
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+
+    .h1 h1{
+        margin-top: 30px;
+        line-height: 100%;
+    }
+
+    .h2 h2{
+        margin-top: 30px;
+        font-size: 50px;
+    }
+
+    .tx{
+        display: flex;
+        gap: 20px;
+    }
+
+    .sp svg{
+        width: 80px;
+        height: 80px;
+    }
+    
+    .p h1{
+        font-size: 40px;
+    }
+
+    .p p{
+        font-size: 20px;
+    }
+
+    .sc-t h1{
+        font-size: 60px;
+    }
+
+    .sc-t h2{
+        font-size: 50px;
+    }
+
+    .cards{
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+
+    .cards button{
+        display: block;
+    }
+
+    .card{
+        width: 880px;
+        height: 367px;
+    }
+
+    .card-0{
+        display: none;
+    }
+
+    .box{
+        width: 120px;
+        height: 120px;
+    }
+
+    .box svg{
+        height: 50px;
+        width: 50px;
+    }
+
+    .card-text h1{
+        font-size: 50px;
+    }
+
+    .card-text p{
+        font-size: 29px;
+    }
+
+    .sc-t2 h1{
+        font-size: 60px;
+    }
+
+    .sc-t2 p{
+        font-size: 40px;
+        line-height: 140%;
+    }
+
+    .text-1 h1{
+        font-size: 60px;
+    }
+
+    .text-1 p{
+        font-size: 50px;
+    }
+
+    .cards-2{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        flex-wrap: wrap;
+        gap: 50px;
+    }
+
+    .card-2{
+        width: 880px;
+        height: 600px;
+    }
+
+    .card-2 button{
+        width: 269px;
+        height: 120px;
+        color: $w;
+        font-size: 40px;
+        margin-top: -10px;
+        background-color: #000;
+
+      &:hover {
+        color: #000;
+        background-color: $w;
+        transform: scale(1.05);
+       }
+
+      &:active {
+    transform: scale(0.97);
+       }
+    }
+
+    .card-02{
+        display: none;
+        width: 880px;
+        height: 467px;
+    }
+
+    .card-2 h6{
+        font-size: 80px;
+    }
+
+    .card-2 h1{
+        font-size: 80px;
+    }
+
+    .card-2 span{
+        font-size: 50px;
+    }
+
+    .cards-2 button{
+        display: block;
+    }
+
+    .txts h1{
+        font-size: 45px;
+    }
+
+    .text-2{
+        margin-top: 100px;
+    }
+
+    .text-2 h6{
+        font-size: 60px;
+    }
+
+    .text-2 h1{
+        font-size: 50px;
+    }
+    
+    .text-2 button{
+       width: 289px;
+       height: 120px;
+       font-size: 40px;
+    }
+
+    footer{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+
+    .ft-1 h1{
+        text-align: center;
+        font-size: 80px;
+    }
+
+    .ft-1 p{
+        text-align: center;
+        line-height: 100%;
+        font-size: 50px;
+    }
+
+    .web{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        margin-top: 20px;
+    }
+
+    .web svg{
+        width: 80px;
+        height: 80px;
+    }
+
+    .ft-2{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        margin-top: 50px;
+        gap: 100px;
+    }
+
+    .f h1{
+        font-size: 45px;
+    }
+
+    .f h2{
+        font-size: 60px;
+    }
+}
+
+@media (max-width: 380px) {
+    .logo a{
+        font-size: 80px;
+    }
+    
+    nav{
+        height: 200px;
+    }
+
+    .hamburger img{
+        width: 200px;
+        height: 200px;
+    }
+
+    .ht{
+        display: flex;
+        flex-direction: column-reverse;
+        flex-wrap: wrap;
+    }
+
+    .img img{
+        width: 1200px;
+        height: 1200px;
+    }
+
+    .tt h1{
+        margin-top: 50px;
+        font-size: 100px;
+    }
+
+    .tt p{
+        margin-top: 30px;
+        font-size: 40px;
+    }
+
+    .tt button{
+        width: 326px;
+        height: 83px;
+        font-size: 30px;
+    }
+
+    .f p{
+        font-size: 80px;
+    }
+
+    .f h2{
+        font-size: 40px;
+    }
+
+    .f h3{
+        font-size: 30px;
+    }
+
+    .ht-2 h1{
+        text-align: center;
+        font-size: 80px;
+    }
+
+    .two{
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+
+    .h1 h1{
+        margin-top: 30px;
+        line-height: 100%;
+    }
+
+    .h2 h2{
+        margin-top: 30px;
+        font-size: 50px;
+    }
+
+    .tx{
+        display: flex;
+        gap: 20px;
+    }
+
+    .sp svg{
+        width: 80px;
+        height: 80px;
+    }
+    
+    .p h1{
+        font-size: 40px;
+    }
+
+    .p p{
+        font-size: 20px;
+    }
+
+    .sc-t h1{
+        font-size: 60px;
+    }
+
+    .sc-t h2{
+        font-size: 50px;
+    }
+
+    .cards{
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+
+    .cards button{
+        display: block;
+    }
+
+    .card{
+        width: 880px;
+        height: 367px;
+    }
+
+    .card-0{
+        display: none;
+    }
+
+    .box{
+        width: 120px;
+        height: 120px;
+    }
+
+    .box svg{
+        height: 50px;
+        width: 50px;
+    }
+
+    .card-text h1{
+        font-size: 50px;
+    }
+
+    .card-text p{
+        font-size: 29px;
+    }
+
+    .sc-t2 h1{
+        font-size: 60px;
+    }
+
+    .sc-t2 p{
+        font-size: 40px;
+        line-height: 140%;
+    }
+
+    .text-1 h1{
+        font-size: 60px;
+    }
+
+    .text-1 p{
+        font-size: 50px;
+    }
+
+    .cards-2{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        flex-wrap: wrap;
+        gap: 50px;
+    }
+
+    .card-2{
+        width: 880px;
+        height: 600px;
+    }
+
+    .card-2 button{
+        width: 269px;
+        height: 120px;
+        color: $w;
+        font-size: 40px;
+        margin-top: -10px;
+        background-color: #000;
+
+      &:hover {
+        color: #000;
+        background-color: $w;
+        transform: scale(1.05);
+       }
+
+      &:active {
+    transform: scale(0.97);
+       }
+    }
+
+    .card-02{
+        display: none;
+        width: 880px;
+        height: 467px;
+    }
+
+    .card-2 h6{
+        font-size: 80px;
+    }
+
+    .card-2 h1{
+        font-size: 80px;
+    }
+
+    .card-2 span{
+        font-size: 50px;
+    }
+
+    .cards-2 button{
+        display: block;
+    }
+
+    .txts h1{
+        font-size: 45px;
+    }
+
+    .text-2{
+        margin-top: 100px;
+    }
+
+    .text-2 h6{
+        font-size: 60px;
+    }
+
+    .text-2 h1{
+        font-size: 50px;
+    }
+    
+    .text-2 button{
+       width: 289px;
+       height: 120px;
+       font-size: 40px;
+    }
+
+    footer{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+
+    .ft-1 h1{
+        text-align: center;
+        font-size: 80px;
+    }
+
+    .ft-1 p{
+        text-align: center;
+        line-height: 100%;
+        font-size: 50px;
+    }
+
+    .web{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        margin-top: 20px;
+    }
+
+    .web svg{
+        width: 80px;
+        height: 80px;
+    }
+
+    .ft-2{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        margin-top: 50px;
+        gap: 100px;
+    }
+
+    .f h1{
+        font-size: 45px;
+    }
+
+    .f h2{
+        font-size: 60px;
+    }
+}
+

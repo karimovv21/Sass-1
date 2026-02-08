@@ -1,0 +1,30 @@
+@import "nav";
+@import "header";
+@import "section";
+@import "footer";
+@import "button";
+
+$w: white;
+$b: black;
+$r: rgba(205, 70, 49, 1);
+$g: rgba(77, 77, 77, 1);
+$bg: rgba(247, 237, 232, 1);
+
+:root {
+  --w: white;
+  --b: black;
+  --r: rgba(205, 70, 49, 1);
+  --g: rgba(77, 77, 77, 1);
+  --bg: rgba(247, 237, 232, 1);
+}
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  font-family: jost;
+}

@@ -1,0 +1,132 @@
+$bg: rgba(247, 237, 232, 1);
+$r: rgba(205, 70, 49, 1);
+$b: black;
+$g: rgba(77, 77, 77, 1);
+
+@mixin item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin item-2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+section {
+  margin-top: 2800px;
+  background-color: $bg;
+}
+
+.sect-text h1 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 59.3px;
+  line-height: 120%;
+  letter-spacing: -2%;
+  text-align: center;
+}
+
+.sect-text h2 {
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 22.65px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: $g;
+}
+
+.cards {
+    padding: 24px 8rem;
+  @include item;
+}
+
+.card {
+    border-radius: 10px;
+    border: 2px solid $b;
+  padding: 16px 16px;
+}
+
+.card h1 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: $g;
+  margin-top: 20px;
+}
+
+.card h2 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 36.65px;
+  line-height: 140%;
+  letter-spacing: -2%;
+  color: $r;
+}
+
+.card p {
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: $g;
+}
+
+.bacground-2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.st2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: -500px;
+}
+
+.st2 h1{
+    font-family: Montserrat Alternates;
+font-weight: 700;
+font-size: 59.3px;
+line-height: 120%;
+letter-spacing: -2%;
+text-align: center;
+
+}
+
+.st2 h6{
+    font-family: Montserrat Alternates;
+font-weight: 500;
+font-size: 22.65px;
+line-height: 160%;
+text-align: center;
+color: $g;
+}
+
+.st2 img{
+    margin-left: 230px;
+}
+
+.web h6{
+    font-family: Montserrat Alternates;
+font-weight: 500;
+font-size: 14px;
+line-height: 160%;
+margin-top: 30px;
+}
+
+.webs{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 10px;
+}

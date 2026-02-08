@@ -1,0 +1,35 @@
+@import "sin-nav";
+@import "sin-header";
+@import "sin-section";
+@import "sin-footer";
+@import "sin-button";
+
+$w: white;
+$b: black;
+$r: rgba(205, 70, 49, 1);
+$g: rgba(77, 77, 77, 1);
+$bg: rgba(247, 237, 232, 1);
+
+@mixin item{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+@mixin item-2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  font-family: jost;
+}
+
