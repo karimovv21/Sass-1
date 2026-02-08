@@ -1,0 +1,285 @@
+$bg: rgba(247, 237, 232, 1);
+$w: white;
+$r: rgba(205, 70, 49, 1);
+$b: black;
+$g: rgba(77, 77, 77, 1);
+$s: rgba(237, 243, 247, 1);
+
+.kard {
+  margin-left: 140px;
+  width: 1160px;
+  height: 315px;
+  border-radius: 8px;
+  background-color: $bg;
+  padding: 24px 4rem;
+  margin-top: 120px;
+}
+
+.kard h2 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 100px;
+  line-height: 100%;
+  letter-spacing: -2%;
+  text-align: center;
+  color: $r;
+}
+
+.kard h1 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 50px;
+  line-height: 140%;
+  letter-spacing: -2%;
+  text-align: center;
+}
+
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 50px;
+}
+
+.avatar h1 {
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 160%;
+  letter-spacing: 0%;
+}
+
+.cards-1 {
+  @include item();
+  margin-top: 100px;
+}
+
+.card-1 {
+  width: 570px;
+  height: 360px;
+  border-radius: 8px;
+  background-color: $w;
+  padding: 40px 40px;
+  margin-left: 100px;
+}
+
+.card-1 h1 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 95.95px;
+  line-height: 120%;
+  letter-spacing: -2%;
+  text-align: start;
+  color: $r;
+}
+
+.card-1 h5 {
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 22.65px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: $g;
+}
+
+.avatar-2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.avatar-2 h6 {
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: $g;
+}
+
+.card-02 {
+  width: 570px;
+  height: 360px;
+  border-radius: 8px;
+  background-color: $w;
+  padding: 40px 40px;
+}
+
+.card-02 h1 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 95.95px;
+  line-height: 120%;
+  letter-spacing: -2%;
+  text-align: start;
+  color: $r;
+}
+
+.card-02 h5 {
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 22.65px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: $g;
+}
+
+.cards-2 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 24px 4rem;
+}
+
+.card-2 {
+  width: 373px;
+  height: 202px;
+  gap: 30px;
+  @include item-2();
+  flex-direction: column;
+}
+
+.card-2 h1 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 22.65px;
+  line-height: 140%;
+  letter-spacing: -2%;
+  text-align: center;
+  margin-top: -40px;
+}
+
+.card-2 p {
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  text-align: center;
+  margin-top: -20px;
+}
+
+.cards-3 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;
+  padding: 0px 6rem;
+  margin-top: 100px;
+}
+
+.card-3 {
+  width: 570px;
+  height: 249px;
+  border-width: 2px;
+  border-radius: 12px;
+  border: 2px solid $b;
+  padding: 16px 16px;
+}
+
+.cr {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.ct h6 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 160%;
+  color: $r;
+}
+
+.ct h1 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 22.65px;
+  line-height: 140%;
+  letter-spacing: -2%;
+  color: $r;
+}
+
+.ct p {
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 160%;
+  color: $g;
+  margin-top: 10px;
+}
+
+.avatar-2 {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  justify-content: space-between;
+}
+
+.av {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.av h6 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 160%;
+  color: $g;
+}
+
+.a-b {
+  display: flex;
+  gap: 6px;
+}
+
+.a1 {
+  width: px;
+  height: 31px;
+  border-width: 1px;
+  border-radius: 4px;
+  padding: 6px 12px;
+
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 160%;
+  color: $g;
+}
+
+.cards-4 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 24px 8rem;
+}
+
+.card-4 {
+  width: 373px;
+  height: 357px;
+  border-radius: 8px;
+  border-width: 1.5px;
+  border: 2px solid $b;
+  padding: 40px 60px;
+}
+
+.card-4 h2 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 36.65px;
+  line-height: 140%;
+  letter-spacing: -2%;
+}
+
+.card-4 h3 {
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  margin-top: 20px;
+  color: $g;
+}

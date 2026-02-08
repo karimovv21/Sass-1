@@ -1,0 +1,174 @@
+$w: white;
+$b: black;
+$g: rgba(77, 77, 77, 1);
+$r: rgba(205, 70, 49, 1);
+
+@mixin item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin item-2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+nav button {
+  width: 188px;
+  height: 41px;
+  border-radius: 8px;
+  border-width: 2px;
+  padding: 12px 24px;
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 100%;
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+.btns {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.btn-1 {
+  background-color: $b;
+  color: $w;
+  border: none;
+  box-shadow: 7px 7px 7px $b;
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+.head-text button {
+  width: 160px;
+  height: 62px;
+  border: 3px solid $b;
+  border-radius: 8px;
+  padding: 20px 20px;
+  background-color: $b;
+  box-shadow: 7px 7px 7px $b;
+  margin-top: 20px;
+
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: $w;
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+.head-text-4 button {
+  margin-left: 620px;
+  width: 160px;
+  height: 62px;
+  border: 3px solid $b;
+  border-radius: 8px;
+  padding: 20px 20px;
+  background-color: $b;
+  box-shadow: 7px 7px 7px $b;
+  margin-top: 20px;
+
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: $w;
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+.a1 {
+  width: 73px;
+  height: 31px;
+  border-width: 1px;
+  border-radius: 4px;
+  padding: 6px 12px;
+
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 160%;
+  color: $g;
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+.a2 {
+  width: 65px;
+  height: 31px;
+  border-width: 1px;
+  border-radius: 4px;
+  padding: 6px 12px;
+
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 160%;
+  color: $g;
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+.sec-btn {
+    margin-left: 600px;
+  width: 253px;
+  height: 62px;
+  border: 3px solid $b;
+  border-radius: 8px;
+  padding: 20px 20px;
+  background-color: $b;
+  box-shadow: 7px 7px 7px $b;
+  margin-top: 20px;
+
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: $w;
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+.btns-2 button{
+  width: 160px;
+  height: 62px;
+  border: 3px solid $b;
+  border-radius: 8px;
+  padding: 20px 20px;
+  background-color: $b;
+  box-shadow: 7px 7px 7px $b;
+
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: $w;
+
+  &:active {
+    transform: scale(0.97);
+  }
+}

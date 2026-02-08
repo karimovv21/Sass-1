@@ -1,0 +1,169 @@
+$bg: rgba(247, 237, 232, 1);
+$w: white;
+$r: rgba(205, 70, 49, 1);
+$b: black;
+$g: rgba(77, 77, 77, 1);
+
+@mixin item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin item-2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+header {
+  height: 700px;
+  background-color: $bg;
+}
+
+.bacground {
+  @include item;
+}
+
+.head-text {
+  margin-top: -400px;
+}
+
+.head-text h1 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 96px;
+  line-height: 100%;
+  letter-spacing: -4%;
+  text-align: center;
+}
+
+.head-text span {
+  color: $r;
+}
+
+.head-text p {
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.cards {
+  @include item();
+  padding: 24px 5rem;
+}
+
+.card {
+  width: 373px;
+  height: 235px;
+  border-radius: 8px;
+  border-width: 1.5px;
+  border: 2px solid $b;
+  background-color: $w;
+  margin-top: 20px;
+  box-shadow: 10px 10px 10px $r;
+
+  &:hover {
+    transform: translateY(-10px);
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+.card h1 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 59.3px;
+  line-height: 120%;
+  letter-spacing: -2%;
+  text-align: center;
+  margin-top: 60px;
+}
+
+.card span {
+  color: $r;
+}
+
+.card h2 {
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+.head-text-2 h1 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 59.3px;
+  line-height: 120%;
+  letter-spacing: -2%;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.head-text-2 h6 {
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 22.65px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: $g;
+}
+
+.head-text-2 img {
+  padding: 24px 10rem;
+}
+
+.head-text-3 {
+  padding: 24px 10rem;
+}
+
+.head-text-3 h1 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 36.65px;
+  line-height: 140%;
+  letter-spacing: -2%;
+  text-align: center;
+}
+
+.one {
+  @include item();
+  margin-top: 20px;
+}
+
+.one p {
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: $g;
+}
+
+.one span {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: $b;
+}
+
+.one a {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: $b;
+}

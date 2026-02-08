@@ -1,0 +1,188 @@
+$bg: rgba(247, 237, 232, 1);
+$w: white;
+$r: rgba(205, 70, 49, 1);
+$b: black;
+$g: rgba(77, 77, 77, 1);
+$s: rgba(237, 243, 247, 1);
+
+@mixin item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin item-2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+section {
+  margin-top: 3000px;
+}
+
+.st h1 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 59.3px;
+  line-height: 120%;
+  letter-spacing: -2%;
+  text-align: center;
+  color: $b;
+  margin-top: -60px;
+}
+
+.st img {
+  margin-left: 520px;
+  margin-top: 100px;
+}
+
+.links-2 {
+  @include item;
+  padding: 24px 4rem;
+}
+
+.links-2 a {
+  text-decoration: none;
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 22.65px;
+  line-height: 160%;
+  color: $g;
+
+  &:hover {
+    color: $r;
+  }
+}
+
+.st span {
+  margin-left: 150px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  padding: 24px 7rem;
+  gap: 30px;
+}
+
+.card {
+  width: 570px;
+  height: 634px;
+  border-radius: 8px;
+  border-width: 2px;
+  padding: 16px 16px;
+  border: 2px solid $b;
+
+  &:hover {
+    transform: translateY(-10px);
+  }
+}
+
+.card h6 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 160%;
+  color: $g;
+  margin-top: 40px;
+}
+
+.card h1 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 36.65px;
+  line-height: 140%;
+  letter-spacing: -2%;
+  color: $r;
+}
+
+.card p {
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 160%;
+  color: $g;
+}
+
+.flex {
+  @include item;
+}
+
+.b2 h1 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 160%;
+  color: $g;
+}
+
+.sct-1 {
+  height: 1356px;
+  background-color: $bg;
+}
+
+.sct-1 h1 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 59.3px;
+  line-height: 120%;
+  letter-spacing: -2%;
+  text-align: center;
+}
+
+.sct-1 p {
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 22.65px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+.sct-2 {
+  margin-top: 140px;
+}
+
+.sct-2 h1 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 59.3px;
+  line-height: 120%;
+  letter-spacing: -2%;
+  text-align: center;
+}
+
+.sct-2 p {
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 22.65px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: $g;
+}
+
+.btns-2 {
+  @include item-2();
+  gap: 70px;
+  margin-top: 90px;
+}
+
+.btns-2 h6 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 22.65px;
+  line-height: 140%;
+  letter-spacing: -2%;
+  color: $r;
+}
+
+.btns-2 span {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: $g;
+}

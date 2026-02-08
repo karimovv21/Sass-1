@@ -1,0 +1,169 @@
+$bg: rgba(247, 237, 232, 1);
+$w: white;
+$r: rgba(205, 70, 49, 1);
+$b: black;
+$g: rgba(77, 77, 77, 1);
+$s: rgba(237, 243, 247, 1);
+
+@mixin item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin item-2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+header {
+  height: 1300px;
+  background-color: $bg;
+}
+
+.bacground {
+  @include item;
+}
+
+.head-text {
+  @include item-2();
+  flex-direction: column;
+  margin-top: -450px;
+}
+
+.head-text h1 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 96px;
+  line-height: 100%;
+  letter-spacing: -4%;
+  text-align: center;
+}
+
+.head-text span {
+  color: $r;
+}
+
+.head-text p {
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: $g;
+}
+
+.images-1 {
+  @include item();
+  gap: 30px;
+  margin-top: 120px;
+  margin-left: -200px;
+}
+
+.lines {
+  margin-top: 120px;
+}
+
+.line-text {
+  @include item();
+}
+
+.line-text h1 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 22.65px;
+  line-height: 140%;
+  letter-spacing: -2%;
+}
+
+.line-img {
+  @include item();
+}
+
+.head-text-2 {
+  margin-top: 150px;
+}
+
+.head-text-2 p {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 59.3px;
+  line-height: 120%;
+  letter-spacing: -2%;
+  text-align: center;
+}
+
+.images-2 {
+  @include item();
+  padding: 24px 4rem;
+  margin-top: 100px;
+}
+
+.img-1 {
+  @include item-2();
+  flex-direction: column;
+}
+
+.img-1 p {
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: $g;
+}
+
+.head-text-3 {
+  height: 935px;
+  background-color: $s;
+  margin-top: 140px;
+}
+
+.head-text-3 h1 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 59.3px;
+  line-height: 120%;
+  letter-spacing: -2%;
+  text-align: center;
+}
+
+.head-text-3 p {
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 22.65px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: $g;
+}
+
+.span svg {
+  margin-left: 100px;
+  margin-top: 100px;
+}
+
+.head-text-4 {
+  margin-top: 100px;
+}
+
+.head-text-4 h1 {
+  font-family: Montserrat Alternates;
+  font-weight: 700;
+  font-size: 59.3px;
+  line-height: 120%;
+  letter-spacing: -2%;
+  text-align: center;
+}
+
+.head-text-4 p {
+  font-family: Montserrat Alternates;
+  font-weight: 500;
+  font-size: 22.65px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  text-align: center;
+}
